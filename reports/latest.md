@@ -1,6 +1,6 @@
 # Job Scan Report
 
-Scanned: 2026-11-27T15:59:38.794Z
+Scanned: 2026-11-28T14:56:38.503Z
 Location: Germany
 Keywords: SAP Commerce Cloud, Hybris, SAP CX, SAP Commerce
 Total unique matches: 0
